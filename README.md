@@ -90,6 +90,9 @@ npm start
 
 The free preview includes the tree, search, inspector, formatter, cURL snippets, files up to 256 KB, and short previews of the table, JSONPath, diff, schema and types. Pro unlocks full results, CSV and report export, JSON Patch, schema validation, live requests, the other snippets and larger files.
 
+- [JSON Tree Inspector Pro Unlock, $4.99 on Payhip](https://payhip.com/b/re87N)
+- [JSON Tree Inspector Pro Unlock, $4.99 on Ko-fi](https://ko-fi.com/s/04458d82c0)
+- [ClayFolks Bundle 3 — 9 Pro Apps & Kits, $24.99 on Payhip](https://payhip.com/b/kYZSI) or [$24.99 on Ko-fi](https://ko-fi.com/s/345e9e7b12): includes JSON Tree Inspector Pro
 - [$29.99 ClayFolks All-Access Pass](https://payhip.com/b/DQT94): unlocks Pro here and in the other ClayFolks Pro apps
 
 To activate, click **Unlock Pro** in the app and paste your license key. The key is checked on your device.

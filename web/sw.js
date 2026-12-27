@@ -1,7 +1,7 @@
 // Made by Farbod Yekta.
 // App shell is served from cache and refreshed in the background, so the app opens offline.
 const PREFIX = "json-tree-inspector-";
-const VERSION = PREFIX + "v1";
+const VERSION = PREFIX + "v2-pro-links";
 const SHELL = [
   "./",
   "index.html",
