@@ -1,0 +1,24 @@
+{
+  "name": "json-tree-inspector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JSON tree and REST response explorer: searchable tree and table, JSONPath, response diff, JSON Schema, TypeScript, Go and Python types, and request snippets.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://clayfolks.github.io/json-tree-inspector/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClayFolks/json-tree-inspector.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node api/server.js",
+    "sync": "node scripts/sync-data.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "vectors": "node scripts/make-vectors.mjs",
+    "test:go": "cd go && go test ./...",
+    "test:python": "python3 -m unittest discover -s tests"
+  }
+}

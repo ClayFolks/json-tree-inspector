@@ -1,0 +1,3897 @@
+{
+ "diff": [
+  {
+   "name": "orders by id",
+   "before": {
+    "request_id": "req_7c1e90",
+    "page": 1,
+    "per_page": 24,
+    "total": 318,
+    "next": "https://api.example.com/v1/orders?page=2",
+    "data": [
+     {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     },
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Portland",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      }
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "UPS",
+       "number": "TRK70010634"
+      }
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 207,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      }
+     }
+    ]
+   },
+   "after": {
+    "request_id": "req_d20b4f",
+    "page": 1,
+    "per_page": 24,
+    "total": 319,
+    "next": "https://api.example.com/v2/orders?page=2",
+    "data": [
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Alicante",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010634"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false,
+      "currency": "USD"
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": "207",
+      "discount_code": null,
+      "gift": false,
+      "currency": "USD"
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4125,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e43d558",
+      "status": "paid",
+      "placed_at": "2026-11-26T09:12:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true,
+      "currency": "USD"
+     }
+    ]
+   },
+   "arrayKey": "id",
+   "ignore": [
+    "request_id"
+   ],
+   "changes": [
+    {
+     "op": "removed",
+     "path": "$.data[id=4101]",
+     "before": {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     }
+    },
+    {
+     "op": "added",
+     "path": "$.data[id=4102].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[id=4102].customer.address.city",
+     "before": "Portland",
+     "after": "Alicante",
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[id=4103].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[id=4103].tracking.carrier",
+     "before": "UPS",
+     "after": "DHL",
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[id=4104].currency",
+     "after": "USD"
+    },
+    {
+     "op": "added",
+     "path": "$.data[id=4105].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[id=4105].subtotal",
+     "before": 207,
+     "after": "207",
+     "typeChanged": true
+    },
+    {
+     "op": "added",
+     "path": "$.data[id=4106].currency",
+     "after": "USD"
+    },
+    {
+     "op": "added",
+     "path": "$.data[id=4125]",
+     "after": {
+      "id": 4125,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e43d558",
+      "status": "paid",
+      "placed_at": "2026-11-26T09:12:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true,
+      "currency": "USD"
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.next",
+     "before": "https://api.example.com/v1/orders?page=2",
+     "after": "https://api.example.com/v2/orders?page=2",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.total",
+     "before": 318,
+     "after": 319,
+     "typeChanged": false
+    }
+   ]
+  },
+  {
+   "name": "orders by position",
+   "before": {
+    "request_id": "req_7c1e90",
+    "page": 1,
+    "per_page": 24,
+    "total": 318,
+    "next": "https://api.example.com/v1/orders?page=2",
+    "data": [
+     {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     },
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Portland",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      }
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "UPS",
+       "number": "TRK70010634"
+      }
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 207,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      }
+     }
+    ]
+   },
+   "after": {
+    "request_id": "req_d20b4f",
+    "page": 1,
+    "per_page": 24,
+    "total": 319,
+    "next": "https://api.example.com/v2/orders?page=2",
+    "data": [
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Alicante",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010634"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false,
+      "currency": "USD"
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": "207",
+      "discount_code": null,
+      "gift": false,
+      "currency": "USD"
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4125,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e43d558",
+      "status": "paid",
+      "placed_at": "2026-11-26T09:12:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true,
+      "currency": "USD"
+     }
+    ]
+   },
+   "arrayKey": "",
+   "ignore": [],
+   "changes": [
+    {
+     "op": "added",
+     "path": "$.data[0].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].customer.address.city",
+     "before": "Valencia",
+     "after": "Alicante",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].customer.address.country",
+     "before": "ES",
+     "after": "US",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].customer.email",
+     "before": "mateo.ruiz@example.com",
+     "after": "harper.lane@example.com",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].customer.id",
+     "before": 901,
+     "after": 900,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].customer.name",
+     "before": "Mateo Ruiz",
+     "after": "Harper Lane",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].discount_code",
+     "before": "NOV10",
+     "after": null,
+     "typeChanged": true
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].gift",
+     "before": true,
+     "after": false,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].id",
+     "before": 4101,
+     "after": 4102,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].items[0].name",
+     "before": "Mechanical keyboard",
+     "after": "USB-C dock",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].items[0].quantity",
+     "before": 1,
+     "after": 2,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].items[0].sku",
+     "before": "KB-104",
+     "after": "DK-018",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].items[0].unit_price",
+     "before": 129,
+     "after": 189.99,
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[0].items[1]",
+     "after": {
+      "sku": "KB-104",
+      "name": "Mechanical keyboard",
+      "quantity": 3,
+      "unit_price": 129
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].placed_at",
+     "before": "2026-11-02T08:00:00Z",
+     "after": "2026-11-03T09:13:00Z",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].reference",
+     "before": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+     "after": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].status",
+     "before": "paid",
+     "after": "shipped",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[0].subtotal",
+     "before": 129,
+     "after": 766.98,
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[0].tracking",
+     "after": {
+      "carrier": "DHL",
+      "number": "TRK70010317"
+     }
+    },
+    {
+     "op": "added",
+     "path": "$.data[1].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].customer.address.city",
+     "before": "Portland",
+     "after": "Lyon",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].customer.address.country",
+     "before": "US",
+     "after": "FR",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].customer.email",
+     "before": "harper.lane@example.com",
+     "after": "lucie.martin@example.com",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].customer.id",
+     "before": 900,
+     "after": 905,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].customer.name",
+     "before": "Harper Lane",
+     "after": "Lucie Martin",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].id",
+     "before": 4102,
+     "after": 4103,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[0].name",
+     "before": "USB-C dock",
+     "after": "1080p webcam",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[0].quantity",
+     "before": 2,
+     "after": 3,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[0].sku",
+     "before": "DK-018",
+     "after": "WC-108",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[0].unit_price",
+     "before": 189.99,
+     "after": 74.9,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[1].name",
+     "before": "Mechanical keyboard",
+     "after": "USB-C dock",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[1].quantity",
+     "before": 3,
+     "after": 1,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[1].sku",
+     "before": "KB-104",
+     "after": "DK-018",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].items[1].unit_price",
+     "before": 129,
+     "after": 189.99,
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[1].items[2]",
+     "after": {
+      "sku": "KB-104",
+      "name": "Mechanical keyboard",
+      "quantity": 2,
+      "unit_price": 129
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].placed_at",
+     "before": "2026-11-03T09:13:00Z",
+     "after": "2026-11-04T10:26:00Z",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].reference",
+     "before": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+     "after": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].status",
+     "before": "shipped",
+     "after": "delivered",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].subtotal",
+     "before": 766.98,
+     "after": 672.69,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[1].tracking.number",
+     "before": "TRK70010317",
+     "after": "TRK70010634",
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[2].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].customer.address.city",
+     "before": "Lyon",
+     "after": "Lagos",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].customer.address.country",
+     "before": "FR",
+     "after": "NG",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].customer.email",
+     "before": "lucie.martin@example.com",
+     "after": "amara.obi@example.com",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].customer.id",
+     "before": 905,
+     "after": 904,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].customer.name",
+     "before": "Lucie Martin",
+     "after": "Amara Obi",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].id",
+     "before": 4103,
+     "after": 4104,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].items[0].name",
+     "before": "1080p webcam",
+     "after": "Wireless mouse",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].items[0].quantity",
+     "before": 3,
+     "after": 1,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].items[0].sku",
+     "before": "WC-108",
+     "after": "MS-220",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].items[0].unit_price",
+     "before": 74.9,
+     "after": 59.5,
+     "typeChanged": false
+    },
+    {
+     "op": "removed",
+     "path": "$.data[2].items[1]",
+     "before": {
+      "sku": "DK-018",
+      "name": "USB-C dock",
+      "quantity": 1,
+      "unit_price": 189.99
+     }
+    },
+    {
+     "op": "removed",
+     "path": "$.data[2].items[2]",
+     "before": {
+      "sku": "KB-104",
+      "name": "Mechanical keyboard",
+      "quantity": 2,
+      "unit_price": 129
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].placed_at",
+     "before": "2026-11-04T10:26:00Z",
+     "after": "2026-11-05T11:39:00Z",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].reference",
+     "before": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+     "after": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].status",
+     "before": "delivered",
+     "after": "paid",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[2].subtotal",
+     "before": 672.69,
+     "after": 59.5,
+     "typeChanged": false
+    },
+    {
+     "op": "removed",
+     "path": "$.data[2].tracking",
+     "before": {
+      "carrier": "UPS",
+      "number": "TRK70010634"
+     }
+    },
+    {
+     "op": "added",
+     "path": "$.data[3].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].customer.address.city",
+     "before": "Lagos",
+     "after": "Osaka",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].customer.address.country",
+     "before": "NG",
+     "after": "JP",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].customer.email",
+     "before": "amara.obi@example.com",
+     "after": "kenji.mori@example.com",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].customer.id",
+     "before": 904,
+     "after": 903,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].customer.name",
+     "before": "Amara Obi",
+     "after": "Kenji Mori",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].id",
+     "before": 4104,
+     "after": 4105,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].items[0].name",
+     "before": "Wireless mouse",
+     "after": "Braided cable, 2 m",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].items[0].quantity",
+     "before": 1,
+     "after": 2,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].items[0].sku",
+     "before": "MS-220",
+     "after": "CB-009",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].items[0].unit_price",
+     "before": 59.5,
+     "after": 14.25,
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[3].items[1]",
+     "after": {
+      "sku": "MS-220",
+      "name": "Wireless mouse",
+      "quantity": 3,
+      "unit_price": 59.5
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].placed_at",
+     "before": "2026-11-05T11:39:00Z",
+     "after": "2026-11-06T12:52:00Z",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].reference",
+     "before": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+     "after": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].status",
+     "before": "paid",
+     "after": "refunded",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[3].subtotal",
+     "before": 59.5,
+     "after": "207",
+     "typeChanged": true
+    },
+    {
+     "op": "added",
+     "path": "$.data[4].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].customer.address.city",
+     "before": "Osaka",
+     "after": "Bergen",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].customer.address.country",
+     "before": "JP",
+     "after": "NO",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].customer.email",
+     "before": "kenji.mori@example.com",
+     "after": "ingrid.solberg@example.com",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].customer.id",
+     "before": 903,
+     "after": 902,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].customer.name",
+     "before": "Kenji Mori",
+     "after": "Ingrid Solberg",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].discount_code",
+     "before": null,
+     "after": "NOV10",
+     "typeChanged": true
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].id",
+     "before": 4105,
+     "after": 4106,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[0].name",
+     "before": "Braided cable, 2 m",
+     "after": "Desk lamp",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[0].quantity",
+     "before": 2,
+     "after": 3,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[0].sku",
+     "before": "CB-009",
+     "after": "LT-033",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[0].unit_price",
+     "before": 14.25,
+     "after": 46,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[1].name",
+     "before": "Wireless mouse",
+     "after": "Braided cable, 2 m",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[1].quantity",
+     "before": 3,
+     "after": 1,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[1].sku",
+     "before": "MS-220",
+     "after": "CB-009",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].items[1].unit_price",
+     "before": 59.5,
+     "after": 14.25,
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[4].items[2]",
+     "after": {
+      "sku": "MS-220",
+      "name": "Wireless mouse",
+      "quantity": 2,
+      "unit_price": 59.5
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].placed_at",
+     "before": "2026-11-06T12:52:00Z",
+     "after": "2026-11-07T13:05:00Z",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].reference",
+     "before": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+     "after": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].status",
+     "before": "refunded",
+     "after": "shipped",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[4].subtotal",
+     "before": 207,
+     "after": 271.25,
+     "typeChanged": false
+    },
+    {
+     "op": "added",
+     "path": "$.data[4].tracking",
+     "after": {
+      "carrier": "DHL",
+      "number": "TRK70011585"
+     }
+    },
+    {
+     "op": "added",
+     "path": "$.data[5].currency",
+     "after": "USD"
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].customer.address.city",
+     "before": "Bergen",
+     "after": "Valencia",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].customer.address.country",
+     "before": "NO",
+     "after": "ES",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].customer.email",
+     "before": "ingrid.solberg@example.com",
+     "after": "mateo.ruiz@example.com",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].customer.id",
+     "before": 902,
+     "after": 901,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].customer.name",
+     "before": "Ingrid Solberg",
+     "after": "Mateo Ruiz",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].gift",
+     "before": false,
+     "after": true,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].id",
+     "before": 4106,
+     "after": 4125,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].items[0].name",
+     "before": "Desk lamp",
+     "after": "Mechanical keyboard",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].items[0].quantity",
+     "before": 3,
+     "after": 1,
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].items[0].sku",
+     "before": "LT-033",
+     "after": "KB-104",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].items[0].unit_price",
+     "before": 46,
+     "after": 129,
+     "typeChanged": false
+    },
+    {
+     "op": "removed",
+     "path": "$.data[5].items[1]",
+     "before": {
+      "sku": "CB-009",
+      "name": "Braided cable, 2 m",
+      "quantity": 1,
+      "unit_price": 14.25
+     }
+    },
+    {
+     "op": "removed",
+     "path": "$.data[5].items[2]",
+     "before": {
+      "sku": "MS-220",
+      "name": "Wireless mouse",
+      "quantity": 2,
+      "unit_price": 59.5
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].placed_at",
+     "before": "2026-11-07T13:05:00Z",
+     "after": "2026-11-26T09:12:00Z",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].reference",
+     "before": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+     "after": "8f14e45f-ceea-467f-a8b0-4c1d2e43d558",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].status",
+     "before": "shipped",
+     "after": "paid",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.data[5].subtotal",
+     "before": 271.25,
+     "after": 129,
+     "typeChanged": false
+    },
+    {
+     "op": "removed",
+     "path": "$.data[5].tracking",
+     "before": {
+      "carrier": "DHL",
+      "number": "TRK70011585"
+     }
+    },
+    {
+     "op": "changed",
+     "path": "$.next",
+     "before": "https://api.example.com/v1/orders?page=2",
+     "after": "https://api.example.com/v2/orders?page=2",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.request_id",
+     "before": "req_7c1e90",
+     "after": "req_d20b4f",
+     "typeChanged": false
+    },
+    {
+     "op": "changed",
+     "path": "$.total",
+     "before": 318,
+     "after": 319,
+     "typeChanged": false
+    }
+   ]
+  },
+  {
+   "name": "types and nulls",
+   "before": {
+    "a": 1,
+    "b": null,
+    "c": [
+     1,
+     2,
+     3
+    ],
+    "x-y": "1"
+   },
+   "after": {
+    "a": "1",
+    "b": {},
+    "c": [
+     1
+    ],
+    "d": null,
+    "x-y": "1"
+   },
+   "arrayKey": "",
+   "ignore": [],
+   "changes": [
+    {
+     "op": "changed",
+     "path": "$.a",
+     "before": 1,
+     "after": "1",
+     "typeChanged": true
+    },
+    {
+     "op": "changed",
+     "path": "$.b",
+     "before": null,
+     "after": {},
+     "typeChanged": true
+    },
+    {
+     "op": "removed",
+     "path": "$.c[1]",
+     "before": 2
+    },
+    {
+     "op": "removed",
+     "path": "$.c[2]",
+     "before": 3
+    },
+    {
+     "op": "added",
+     "path": "$.d",
+     "after": null
+    }
+   ]
+  },
+  {
+   "name": "repeated ids fall back to position",
+   "before": [
+    {
+     "id": 1
+    },
+    {
+     "id": 1
+    }
+   ],
+   "after": [
+    {
+     "id": 1
+    },
+    {
+     "id": 2
+    }
+   ],
+   "arrayKey": "id",
+   "ignore": [],
+   "changes": [
+    {
+     "op": "changed",
+     "path": "$[1].id",
+     "before": 1,
+     "after": 2,
+     "typeChanged": false
+    }
+   ]
+  },
+  {
+   "name": "root replaced",
+   "before": [],
+   "after": {},
+   "arrayKey": "",
+   "ignore": [],
+   "changes": [
+    {
+     "op": "changed",
+     "path": "$",
+     "before": [],
+     "after": {},
+     "typeChanged": true
+    }
+   ]
+  },
+  {
+   "name": "same",
+   "before": {
+    "request_id": "req_7c1e90",
+    "page": 1,
+    "per_page": 24,
+    "total": 318,
+    "next": "https://api.example.com/v1/orders?page=2",
+    "data": [
+     {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     },
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Portland",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      }
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "UPS",
+       "number": "TRK70010634"
+      }
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 207,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      }
+     }
+    ]
+   },
+   "after": {
+    "request_id": "req_7c1e90",
+    "page": 1,
+    "per_page": 24,
+    "total": 318,
+    "next": "https://api.example.com/v1/orders?page=2",
+    "data": [
+     {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     },
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Portland",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      }
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "UPS",
+       "number": "TRK70010634"
+      }
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 207,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      }
+     }
+    ]
+   },
+   "arrayKey": "id",
+   "ignore": [],
+   "changes": []
+  }
+ ],
+ "documents": [
+  {
+   "name": "orders",
+   "data": {
+    "request_id": "req_7c1e90",
+    "page": 1,
+    "per_page": 24,
+    "total": 318,
+    "next": "https://api.example.com/v1/orders?page=2",
+    "data": [
+     {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     },
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Portland",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      }
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "UPS",
+       "number": "TRK70010634"
+      }
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 207,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      }
+     }
+    ]
+   },
+   "stats": {
+    "nodes": 172,
+    "depth": 5,
+    "uniqueKeys": 26,
+    "types": {
+     "object": 34,
+     "array": 7,
+     "string": 76,
+     "number": 45,
+     "boolean": 6,
+     "null": 4
+    }
+   },
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     },
+     "page": {
+      "type": "integer"
+     },
+     "per_page": {
+      "type": "integer"
+     },
+     "total": {
+      "type": "integer"
+     },
+     "next": {
+      "type": "string",
+      "format": "uri"
+     },
+     "data": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "integer"
+        },
+        "reference": {
+         "type": "string",
+         "format": "uuid"
+        },
+        "status": {
+         "type": "string"
+        },
+        "placed_at": {
+         "type": "string",
+         "format": "date-time"
+        },
+        "customer": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "integer"
+          },
+          "name": {
+           "type": "string"
+          },
+          "email": {
+           "type": "string",
+           "format": "email"
+          },
+          "address": {
+           "type": "object",
+           "properties": {
+            "city": {
+             "type": "string"
+            },
+            "country": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "city",
+            "country"
+           ]
+          }
+         },
+         "required": [
+          "id",
+          "name",
+          "email",
+          "address"
+         ]
+        },
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "sku": {
+            "type": "string"
+           },
+           "name": {
+            "type": "string"
+           },
+           "quantity": {
+            "type": "integer"
+           },
+           "unit_price": {
+            "type": "number"
+           }
+          },
+          "required": [
+           "sku",
+           "name",
+           "quantity",
+           "unit_price"
+          ]
+         }
+        },
+        "subtotal": {
+         "type": "number"
+        },
+        "discount_code": {
+         "type": [
+          "null",
+          "string"
+         ]
+        },
+        "gift": {
+         "type": "boolean"
+        },
+        "tracking": {
+         "type": "object",
+         "properties": {
+          "carrier": {
+           "type": "string"
+          },
+          "number": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "carrier",
+          "number"
+         ]
+        }
+       },
+       "required": [
+        "id",
+        "reference",
+        "status",
+        "placed_at",
+        "customer",
+        "items",
+        "subtotal",
+        "discount_code",
+        "gift"
+       ]
+      }
+     }
+    },
+    "required": [
+     "request_id",
+     "page",
+     "per_page",
+     "total",
+     "next",
+     "data"
+    ]
+   }
+  },
+  {
+   "name": "mixed",
+   "data": [
+    {
+     "a": 1,
+     "when": "2026-01-02"
+    },
+    {
+     "a": 2.5,
+     "ip": "10.0.0.1"
+    },
+    {
+     "a": null,
+     "k k": [
+      [],
+      [
+       true
+      ]
+     ]
+    }
+   ],
+   "stats": {
+    "nodes": 13,
+    "depth": 4,
+    "uniqueKeys": 4,
+    "types": {
+     "object": 3,
+     "array": 4,
+     "string": 2,
+     "number": 2,
+     "boolean": 1,
+     "null": 1
+    }
+   },
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "array",
+    "items": {
+     "type": "object",
+     "properties": {
+      "a": {
+       "type": [
+        "null",
+        "number"
+       ]
+      },
+      "when": {
+       "type": "string",
+       "format": "date"
+      },
+      "ip": {
+       "type": "string",
+       "format": "ipv4"
+      },
+      "k k": {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "items": {
+         "type": "boolean"
+        }
+       }
+      }
+     },
+     "required": [
+      "a"
+     ]
+    }
+   }
+  },
+  {
+   "name": "empty",
+   "data": {},
+   "stats": {
+    "nodes": 1,
+    "depth": 0,
+    "uniqueKeys": 0,
+    "types": {
+     "object": 1,
+     "array": 0,
+     "string": 0,
+     "number": 0,
+     "boolean": 0,
+     "null": 0
+    }
+   },
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {}
+   }
+  },
+  {
+   "name": "scalar",
+   "data": "hello@example.com",
+   "stats": {
+    "nodes": 1,
+    "depth": 0,
+    "uniqueKeys": 0,
+    "types": {
+     "object": 0,
+     "array": 0,
+     "string": 1,
+     "number": 0,
+     "boolean": 0,
+     "null": 0
+    }
+   },
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "string",
+    "format": "email"
+   }
+  },
+  {
+   "name": "whole",
+   "data": [
+    1,
+    2,
+    300
+   ],
+   "stats": {
+    "nodes": 4,
+    "depth": 1,
+    "uniqueKeys": 0,
+    "types": {
+     "object": 0,
+     "array": 1,
+     "string": 0,
+     "number": 3,
+     "boolean": 0,
+     "null": 0
+    }
+   },
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "array",
+    "items": {
+     "type": "integer"
+    }
+   }
+  }
+ ],
+ "validate": [
+  {
+   "name": "v1 fits itself",
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     },
+     "page": {
+      "type": "integer"
+     },
+     "per_page": {
+      "type": "integer"
+     },
+     "total": {
+      "type": "integer"
+     },
+     "next": {
+      "type": "string",
+      "format": "uri"
+     },
+     "data": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "integer"
+        },
+        "reference": {
+         "type": "string",
+         "format": "uuid"
+        },
+        "status": {
+         "type": "string"
+        },
+        "placed_at": {
+         "type": "string",
+         "format": "date-time"
+        },
+        "customer": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "integer"
+          },
+          "name": {
+           "type": "string"
+          },
+          "email": {
+           "type": "string",
+           "format": "email"
+          },
+          "address": {
+           "type": "object",
+           "properties": {
+            "city": {
+             "type": "string"
+            },
+            "country": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "city",
+            "country"
+           ]
+          }
+         },
+         "required": [
+          "id",
+          "name",
+          "email",
+          "address"
+         ]
+        },
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "sku": {
+            "type": "string",
+            "enum": [
+             "CB-009",
+             "DK-018",
+             "KB-104",
+             "LT-033",
+             "MS-220",
+             "WC-108"
+            ]
+           },
+           "name": {
+            "type": "string"
+           },
+           "quantity": {
+            "type": "integer"
+           },
+           "unit_price": {
+            "type": "number"
+           }
+          },
+          "required": [
+           "sku",
+           "name",
+           "quantity",
+           "unit_price"
+          ]
+         }
+        },
+        "subtotal": {
+         "type": "number"
+        },
+        "discount_code": {
+         "type": [
+          "null",
+          "string"
+         ]
+        },
+        "gift": {
+         "type": "boolean"
+        },
+        "tracking": {
+         "type": "object",
+         "properties": {
+          "carrier": {
+           "type": "string"
+          },
+          "number": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "carrier",
+          "number"
+         ]
+        }
+       },
+       "required": [
+        "id",
+        "reference",
+        "status",
+        "placed_at",
+        "customer",
+        "items",
+        "subtotal",
+        "discount_code",
+        "gift"
+       ]
+      }
+     }
+    },
+    "required": [
+     "request_id",
+     "page",
+     "per_page",
+     "total",
+     "next",
+     "data"
+    ]
+   },
+   "data": {
+    "request_id": "req_7c1e90",
+    "page": 1,
+    "per_page": 24,
+    "total": 318,
+    "next": "https://api.example.com/v1/orders?page=2",
+    "data": [
+     {
+      "id": 4101,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f0000",
+      "status": "paid",
+      "placed_at": "2026-11-02T08:00:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true
+     },
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Portland",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      }
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "UPS",
+       "number": "TRK70010634"
+      }
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 207,
+      "discount_code": null,
+      "gift": false
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      }
+     }
+    ]
+   },
+   "errors": []
+  },
+  {
+   "name": "v2 against v1",
+   "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+     "request_id": {
+      "type": "string"
+     },
+     "page": {
+      "type": "integer"
+     },
+     "per_page": {
+      "type": "integer"
+     },
+     "total": {
+      "type": "integer"
+     },
+     "next": {
+      "type": "string",
+      "format": "uri"
+     },
+     "data": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "id": {
+         "type": "integer"
+        },
+        "reference": {
+         "type": "string",
+         "format": "uuid"
+        },
+        "status": {
+         "type": "string"
+        },
+        "placed_at": {
+         "type": "string",
+         "format": "date-time"
+        },
+        "customer": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "integer"
+          },
+          "name": {
+           "type": "string"
+          },
+          "email": {
+           "type": "string",
+           "format": "email"
+          },
+          "address": {
+           "type": "object",
+           "properties": {
+            "city": {
+             "type": "string"
+            },
+            "country": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "city",
+            "country"
+           ],
+           "additionalProperties": false
+          }
+         },
+         "required": [
+          "id",
+          "name",
+          "email",
+          "address"
+         ],
+         "additionalProperties": false
+        },
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "sku": {
+            "type": "string",
+            "enum": [
+             "CB-009",
+             "DK-018",
+             "KB-104",
+             "LT-033",
+             "MS-220",
+             "WC-108"
+            ]
+           },
+           "name": {
+            "type": "string"
+           },
+           "quantity": {
+            "type": "integer"
+           },
+           "unit_price": {
+            "type": "number"
+           }
+          },
+          "required": [
+           "sku",
+           "name",
+           "quantity",
+           "unit_price"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "subtotal": {
+         "type": "number"
+        },
+        "discount_code": {
+         "type": [
+          "null",
+          "string"
+         ]
+        },
+        "gift": {
+         "type": "boolean"
+        },
+        "tracking": {
+         "type": "object",
+         "properties": {
+          "carrier": {
+           "type": "string"
+          },
+          "number": {
+           "type": "string"
+          }
+         },
+         "required": [
+          "carrier",
+          "number"
+         ],
+         "additionalProperties": false
+        }
+       },
+       "required": [
+        "id",
+        "reference",
+        "status",
+        "placed_at",
+        "customer",
+        "items",
+        "subtotal",
+        "discount_code",
+        "gift"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "request_id",
+     "page",
+     "per_page",
+     "total",
+     "next",
+     "data"
+    ],
+    "additionalProperties": false
+   },
+   "data": {
+    "request_id": "req_d20b4f",
+    "page": 1,
+    "per_page": 24,
+    "total": 319,
+    "next": "https://api.example.com/v2/orders?page=2",
+    "data": [
+     {
+      "id": 4102,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f1eef",
+      "status": "shipped",
+      "placed_at": "2026-11-03T09:13:00Z",
+      "customer": {
+       "id": 900,
+       "name": "Harper Lane",
+       "email": "harper.lane@example.com",
+       "address": {
+        "city": "Alicante",
+        "country": "US"
+       }
+      },
+      "items": [
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 2,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 3,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 766.98,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010317"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4103,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f3dde",
+      "status": "delivered",
+      "placed_at": "2026-11-04T10:26:00Z",
+      "customer": {
+       "id": 905,
+       "name": "Lucie Martin",
+       "email": "lucie.martin@example.com",
+       "address": {
+        "city": "Lyon",
+        "country": "FR"
+       }
+      },
+      "items": [
+       {
+        "sku": "WC-108",
+        "name": "1080p webcam",
+        "quantity": 3,
+        "unit_price": 74.9
+       },
+       {
+        "sku": "DK-018",
+        "name": "USB-C dock",
+        "quantity": 1,
+        "unit_price": 189.99
+       },
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 2,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 672.69,
+      "discount_code": null,
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70010634"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4104,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f5ccd",
+      "status": "paid",
+      "placed_at": "2026-11-05T11:39:00Z",
+      "customer": {
+       "id": 904,
+       "name": "Amara Obi",
+       "email": "amara.obi@example.com",
+       "address": {
+        "city": "Lagos",
+        "country": "NG"
+       }
+      },
+      "items": [
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 1,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 59.5,
+      "discount_code": null,
+      "gift": false,
+      "currency": "USD"
+     },
+     {
+      "id": 4105,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f7bbc",
+      "status": "refunded",
+      "placed_at": "2026-11-06T12:52:00Z",
+      "customer": {
+       "id": 903,
+       "name": "Kenji Mori",
+       "email": "kenji.mori@example.com",
+       "address": {
+        "city": "Osaka",
+        "country": "JP"
+       }
+      },
+      "items": [
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 2,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 3,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": "207",
+      "discount_code": null,
+      "gift": false,
+      "currency": "USD"
+     },
+     {
+      "id": 4106,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e3f9aab",
+      "status": "shipped",
+      "placed_at": "2026-11-07T13:05:00Z",
+      "customer": {
+       "id": 902,
+       "name": "Ingrid Solberg",
+       "email": "ingrid.solberg@example.com",
+       "address": {
+        "city": "Bergen",
+        "country": "NO"
+       }
+      },
+      "items": [
+       {
+        "sku": "LT-033",
+        "name": "Desk lamp",
+        "quantity": 3,
+        "unit_price": 46
+       },
+       {
+        "sku": "CB-009",
+        "name": "Braided cable, 2 m",
+        "quantity": 1,
+        "unit_price": 14.25
+       },
+       {
+        "sku": "MS-220",
+        "name": "Wireless mouse",
+        "quantity": 2,
+        "unit_price": 59.5
+       }
+      ],
+      "subtotal": 271.25,
+      "discount_code": "NOV10",
+      "gift": false,
+      "tracking": {
+       "carrier": "DHL",
+       "number": "TRK70011585"
+      },
+      "currency": "USD"
+     },
+     {
+      "id": 4125,
+      "reference": "8f14e45f-ceea-467f-a8b0-4c1d2e43d558",
+      "status": "paid",
+      "placed_at": "2026-11-26T09:12:00Z",
+      "customer": {
+       "id": 901,
+       "name": "Mateo Ruiz",
+       "email": "mateo.ruiz@example.com",
+       "address": {
+        "city": "Valencia",
+        "country": "ES"
+       }
+      },
+      "items": [
+       {
+        "sku": "KB-104",
+        "name": "Mechanical keyboard",
+        "quantity": 1,
+        "unit_price": 129
+       }
+      ],
+      "subtotal": 129,
+      "discount_code": "NOV10",
+      "gift": true,
+      "currency": "USD"
+     }
+    ]
+   },
+   "errors": [
+    {
+     "path": "$.data[0].currency",
+     "message": "is not allowed here"
+    },
+    {
+     "path": "$.data[1].currency",
+     "message": "is not allowed here"
+    },
+    {
+     "path": "$.data[2].currency",
+     "message": "is not allowed here"
+    },
+    {
+     "path": "$.data[3].subtotal",
+     "message": "should be number, got string"
+    },
+    {
+     "path": "$.data[3].currency",
+     "message": "is not allowed here"
+    },
+    {
+     "path": "$.data[4].currency",
+     "message": "is not allowed here"
+    },
+    {
+     "path": "$.data[5].currency",
+     "message": "is not allowed here"
+    }
+   ]
+  },
+  {
+   "name": "bounds",
+   "schema": {
+    "type": "array",
+    "minItems": 3,
+    "maxItems": 1,
+    "items": {
+     "type": "integer",
+     "minimum": 2,
+     "maximum": 5
+    }
+   },
+   "data": [
+    1,
+    9
+   ],
+   "errors": [
+    {
+     "path": "$",
+     "message": "should have at least 3 items"
+    },
+    {
+     "path": "$",
+     "message": "should have at most 1 items"
+    },
+    {
+     "path": "$[0]",
+     "message": "should be at least 2"
+    },
+    {
+     "path": "$[1]",
+     "message": "should be at most 5"
+    }
+   ]
+  },
+  {
+   "name": "text",
+   "schema": {
+    "properties": {
+     "a": {
+      "minLength": 3
+     },
+     "b": {
+      "maxLength": 1
+     },
+     "c": {
+      "pattern": "^x"
+     },
+     "d": {
+      "format": "ipv4"
+     },
+     "e": {
+      "const": 4
+     }
+    }
+   },
+   "data": {
+    "a": "é",
+    "b": "ab",
+    "c": "y",
+    "d": "300.1.1.1",
+    "e": true
+   },
+   "errors": [
+    {
+     "path": "$.a",
+     "message": "should have at least 3 characters"
+    },
+    {
+     "path": "$.b",
+     "message": "should have at most 1 characters"
+    },
+    {
+     "path": "$.c",
+     "message": "should match ^x"
+    },
+    {
+     "path": "$.d",
+     "message": "should be a valid ipv4"
+    },
+    {
+     "path": "$.e",
+     "message": "should equal 4"
+    }
+   ]
+  },
+  {
+   "name": "refs and choices",
+   "schema": {
+    "$defs": {
+     "id": {
+      "type": "string",
+      "format": "uuid"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id"
+    ],
+    "properties": {
+     "id": {
+      "$ref": "#/$defs/id"
+     },
+     "n": {
+      "anyOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "number"
+       }
+      ]
+     },
+     "m": {
+      "oneOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "integer"
+       }
+      ]
+     },
+     "z": {
+      "$ref": "#/$defs/none"
+     },
+     "no": false
+    }
+   },
+   "data": {
+    "id": "nope",
+    "n": "x",
+    "m": 3,
+    "z": 1,
+    "no": 1
+   },
+   "errors": [
+    {
+     "path": "$.id",
+     "message": "should be a valid uuid"
+    },
+    {
+     "path": "$.n",
+     "message": "does not match any allowed shape"
+    },
+    {
+     "path": "$.m",
+     "message": "should match exactly one allowed shape"
+    },
+    {
+     "path": "$.z",
+     "message": "points to a missing $ref: #/$defs/none"
+    },
+    {
+     "path": "$.no",
+     "message": "is not allowed here"
+    }
+   ]
+  },
+  {
+   "name": "missing keys",
+   "schema": {
+    "required": [
+     "a",
+     "b c"
+    ]
+   },
+   "data": {},
+   "errors": [
+    {
+     "path": "$.a",
+     "message": "is required but missing"
+    },
+    {
+     "path": "$[\"b c\"]",
+     "message": "is required but missing"
+    }
+   ]
+  },
+  {
+   "name": "wrong root type",
+   "schema": {
+    "type": [
+     "array",
+     "null"
+    ]
+   },
+   "data": 5,
+   "errors": [
+    {
+     "path": "$",
+     "message": "should be array or null, got number"
+    }
+   ]
+  }
+ ]
+}

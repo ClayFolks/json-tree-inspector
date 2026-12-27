@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "JSON Tree Inspector",
+    "slug": "json-tree-inspector",
+    "version": "1.0.0",
+    "description": "JSON tree and REST response explorer: searchable tree and table, JSONPath, response diff, JSON Schema, TypeScript, Go and Python types, and request snippets. Made by Farbod Yekta.",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#111416"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clayfolks.jsontreeinspector"
+    },
+    "android": {
+      "package": "com.clayfolks.jsontreeinspector",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#111416"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
